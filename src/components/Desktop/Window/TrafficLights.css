@@ -1,0 +1,53 @@
+.container {
+  --button-size: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(3, var(--button-size));
+  align-items: center;
+  gap: 0.6rem;
+  height: 100%;
+}
+
+.container.unfocused button {
+  --bgcolor: #b6b6b7;
+  --border-color: hsla(var(--system-color-dark-hsl), 0.5);
+}
+
+.container svg {
+  opacity: 0;
+}
+
+.container:hover button {
+  transform: scale(1.2);
+}
+
+.container:hover svg {
+  opacity: 1;
+}
+
+button {
+  height: var(--button-size);
+  width: var(--button-size);
+  border-radius: 50%;
+  background-color: var(--bgcolor);
+  box-shadow: 0 0 0 0.5px var(--border-color);
+  transition: transform 100ms ease-in;
+}
+
+.close-light {
+  --bgcolor: #ff5f56;
+  --border-color: #e0443e;
+}
+
+.stretch-light {
+  --bgcolor: #27c93f;
+  --border-color: #1aab29;
+}
+
+.stretch-light svg {
+  transform: rotate(90deg);
+}
+
+.minimize-light {
+  --bgcolor: #ffbd2e;
+  --border-color: #dea123;
+}
